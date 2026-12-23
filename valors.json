@@ -1,47 +1,47 @@
 [
   {
     "Tarea": "AUDITORIA MOROSIDAD",
-    "Valor": 1470.72,
+    "Valor": 1492.78,
     "ValorPremio": 0
   },
   {
     "Tarea": "CORTE POR IMPAGO COMERCIAL",
-    "Valor": 7619.57,
+    "Valor": 7733.86,
     "ValorPremio": 0
   },
   {
     "Tarea": "CORTE POR IMPAGO RESIDENCIAL",
-    "Valor": 5334.61,
-    "ValorPremio": 6308.39
+    "Valor": 5414.63,
+    "ValorPremio": 6403.01
   },
   {
     "Tarea": "REAPERTURA COMERCIAL",
-    "Valor": 7949.66,
+    "Valor": 8068.91,
     "ValorPremio": 0
   },
   {
     "Tarea": "REAPERTURA RESIDENCIAL",
-    "Valor": 6367.06,
+    "Valor": 6462.56,
     "ValorPremio": 0
   },
   {
     "Tarea": "RECOLOCACION DE MEDIDOR RESIDENCIAL",
-    "Valor": 7949.66,
+    "Valor": 8068.91,
     "ValorPremio": 0
   },
   {
     "Tarea": "RETIRO DE MEDIDOR RESIDENCIAL",
-    "Valor": 10344.63,
+    "Valor": 9770.16,
     "ValorPremio": 0
   },
   {
     "Tarea": "SUSTITUCION DE MEDIDOR",
-    "Valor": 10224.66,
+    "Valor": 10378.03,
     "ValorPremio": 0
   },
   {
     "Tarea": "ADICIONAL REJA",
-    "Valor": 2044.93,
+    "Valor": 2075.61,
     "ValorPremio": 0
   }
 ]
